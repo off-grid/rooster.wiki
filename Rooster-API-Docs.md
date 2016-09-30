@@ -43,6 +43,7 @@
 * **Notes:**
 
 **Reddit API**
+----
 * **Subreddit**
 To request the json for a subreddit. Send the message **subreddit \<subreddit\>**
 
