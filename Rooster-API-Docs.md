@@ -45,22 +45,22 @@
 **Reddit API**
 ----
 * **Subreddit**
-To request the json for a subreddit. Send the message **subreddit \<subreddit\>**
+`To request the json for a subreddit. Send the message **subreddit \<subreddit\>**`
 
-*eg: subreddit all, subreddit funny*
+`*eg: subreddit all, subreddit funny*`
 
-The response will look like this:
+`The response will look like this:`
 
 ```
 {"type":"reddit","children":[{"text":"","score":2624,"author":"DieMikrowelle","time":1474413836,"num_children":"","id":"d7uocg1","children":[]},{"text":"","score":3344,"author":"alphacentaurai","time":1474409725,"num_children":"","id":"d7ul9fd","children":[]},{"text":"","score":4024,"author":"The_Red_Paw","time":1474409266,"num_children":"","id":"d7uky9o","children":[]},{"text":"","score":8714,"author":"RingoStarrVevo","time":1474412370,"num_children":"","id":"d7un82v","children":[]},{"text":"","score":102,"author":"maurosQQ","time":1474412927,"num_children":"","id":"d7unn6c","children":[]}]}
 ```
 
 * **Comments**
-To request the json for comments of a specific reddit thread. Send the message **comments \<subreddit of comment\> \<comment-id\>**
+`To request the json for comments of a specific reddit thread. Send the message **comments \<subreddit of comment\> \<comment-id\>**`
 
-*eg: comments funny 53lu2x*
+`*eg: comments funny 53lu2x*`
 
-The response will look like this:
+`The response will look like this:`
 
 ```
 {"type":"reddit","children":
